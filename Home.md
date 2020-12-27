@@ -35,7 +35,7 @@ Some more example of stemming for root word "like" include:
 -> "likely"
 -> "liking"
 
-**2. Bag of Words Model **
+**2. Bag of Words Model**
 In this model, a text (such as a sentence or a document) is represented as the bag (multiset) of its words, disregarding grammar and even word order but keeping multiplicity.
 
 **3. Naivee Bayes Model:**
